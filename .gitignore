@@ -1,0 +1,6 @@
+pc/token.json
+pc/client_secret.json
+pc/browser_profile/
+pc/pin_state.json
+pc/log.txt
+__pycache__/
